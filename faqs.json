@@ -1,0 +1,324 @@
+{
+  "faqs": [
+    {
+      "id": 1,
+      "question": "How do I reset my password?",
+      "answer": "Click 'Forgot Password' on the login page and follow instructions.",
+      "category": "Account Management",
+      "keywords": ["password", "reset", "login"],
+      "created_at": "2026-01-25T20:52:00"
+    },
+    {
+      "id": 2,
+      "question": "What are your business hours?",
+      "answer": "We operate Monday to Friday, 9 AM to 6 PM.",
+      "category": "General",
+      "keywords": ["hours", "support"],
+      "created_at": "2026-01-25T20:52:00"
+    },
+    {
+      "id": 3,
+      "question": "How do I track my order?",
+      "answer": "Go to Order History in your account to track shipments.",
+      "category": "Orders",
+      "keywords": ["track", "order"],
+      "created_at": "2026-01-25T20:52:00"
+    },
+    {
+      "id": 4,
+      "question": "What payment methods do you accept?",
+      "answer": "We accept Visa, MasterCard, PayPal, and bank transfers.",
+      "category": "Billing",
+      "keywords": ["payment", "card"],
+      "created_at": "2026-01-25T20:52:00"
+    },
+    {
+      "id": 5,
+      "question": "How can I contact customer support?",
+      "answer": "Email support@example.com or use live chat.",
+      "category": "Support",
+      "keywords": ["contact", "support"],
+      "created_at": "2026-01-25T20:52:00"
+    },
+    {
+      "id": 6,
+      "question": "What is the capital of Pakistan?",
+      "answer": "The capital of Pakistan is Islamabad.",
+      "category": "General Knowledge",
+      "keywords": ["capital", "pakistan", "islamabad"],
+      "created_at": "2026-01-25T20:52:00"
+    },
+    {
+      "id": 7,
+      "question": "Where is my order?",
+      "answer": "Go to Order History to check the status.",
+      "category": "Orders",
+      "keywords": ["order", "status"],
+      "created_at": "2026-01-25T20:52:00"
+    },
+    {
+      "id": 8,
+      "question": "Can I cancel my order?",
+      "answer": "Orders can be canceled within 24 hours.",
+      "category": "Orders",
+      "keywords": ["cancel", "order"],
+      "created_at": "2026-01-25T20:52:00"
+    },
+    {
+      "id": 9,
+      "question": "Do you offer refunds?",
+      "answer": "Refunds are processed within 5-7 business days.",
+      "category": "Billing",
+      "keywords": ["refund", "billing"],
+      "created_at": "2026-01-25T20:52:00"
+    },
+    {
+      "id": 10,
+      "question": "How do I change my email?",
+      "answer": "Go to Account Settings to update your email.",
+      "category": "Account Management",
+      "keywords": ["email", "change"],
+      "created_at": "2026-01-25T20:52:00"
+    },
+    {
+      "id": 11,
+      "question": "How do I delete my account?",
+      "answer": "Settings → Account → Delete Account.",
+      "category": "Account Management",
+      "keywords": ["account", "delete"],
+      "created_at": "2026-01-25T20:52:00"
+    },
+    {
+      "id": 12,
+      "question": "Do you ship internationally?",
+      "answer": "Yes, we ship to most countries.",
+      "category": "Shipping",
+      "keywords": ["ship", "international"],
+      "created_at": "2026-01-25T20:52:00"
+    },
+    {
+      "id": 13,
+      "question": "How do I apply a discount code?",
+      "answer": "Enter code during checkout.",
+      "category": "Billing",
+      "keywords": ["discount", "promo"],
+      "created_at": "2026-01-25T20:52:00"
+    },
+    {
+      "id": 14,
+      "question": "Do you offer same-day delivery?",
+      "answer": "Available in selected cities.",
+      "category": "Shipping",
+      "keywords": ["delivery", "same-day"],
+      "created_at": "2026-01-25T20:52:00"
+    },
+    {
+      "id": 15,
+      "question": "Which courier do you use?",
+      "answer": "We use DHL, FedEx, and local partners.",
+      "category": "Shipping",
+      "keywords": ["courier", "shipping"],
+      "created_at": "2026-01-25T20:52:00"
+    },
+    {
+      "id": 16,
+      "question": "How long does shipping take?",
+      "answer": "3-10 days depending on location.",
+      "category": "Shipping",
+      "keywords": ["shipping", "delivery"],
+      "created_at": "2026-01-25T20:52:00"
+    },
+    {
+      "id": 17,
+      "question": "Where can I download invoice?",
+      "answer": "Invoices are in Order Details.",
+      "category": "Billing",
+      "keywords": ["invoice", "billing"],
+      "created_at": "2026-01-25T20:52:00"
+    },
+    {
+      "id": 18,
+      "question": "Do you have a mobile app?",
+      "answer": "Yes, it is available on iOS and Android.",
+      "category": "General",
+      "keywords": ["app", "mobile"],
+      "created_at": "2026-01-25T20:52:00"
+    },
+    {
+      "id": 19,
+      "question": "Is my data secure?",
+      "answer": "We use encryption to protect customer data.",
+      "category": "Security",
+      "keywords": ["data", "security"],
+      "created_at": "2026-01-25T20:52:00"
+    },
+    {
+      "id": 20,
+      "question": "Can I pay cash on delivery?",
+      "answer": "Cash on Delivery is available in selected areas.",
+      "category": "Billing",
+      "keywords": ["cash", "delivery"],
+      "created_at": "2026-01-25T20:52:00"
+    },
+    {
+      "id": 21,
+      "question": "How to register?",
+      "answer": "Click Signup and fill the form.",
+      "category": "General",
+      "keywords": ["register", "signup"],
+      "created_at": "2026-01-25T20:52:00"
+    },
+    {
+      "id": 22,
+      "question": "How to login?",
+      "answer": "Enter email and password to login.",
+      "category": "General",
+      "keywords": ["login", "access"],
+      "created_at": "2026-01-25T20:52:00"
+    },
+    {
+      "id": 23,
+      "question": "Why is my payment failing?",
+      "answer": "Check card validity or try another payment.",
+      "category": "Billing",
+      "keywords": ["payment", "fail"],
+      "created_at": "2026-01-25T20:52:00"
+    },
+    {
+      "id": 24,
+      "question": "Do you provide 24/7 support?",
+      "answer": "Yes, support is available 24/7.",
+      "category": "Support",
+      "keywords": ["support", "24/7"],
+      "created_at": "2026-01-25T20:52:00"
+    },
+    {
+      "id": 25,
+      "question": "Can I return my items?",
+      "answer": "Items can be returned within 14 days.",
+      "category": "Orders",
+      "keywords": ["return", "refund"],
+      "created_at": "2026-01-25T20:52:00"
+    },
+    {
+      "id": 26,
+      "question": "What is AI?",
+      "answer": "AI refers to Artificial Intelligence.",
+      "category": "Education",
+      "keywords": ["ai", "artificial"],
+      "created_at": "2026-01-25T20:52:00"
+    },
+    {
+      "id": 27,
+      "question": "What is Machine Learning?",
+      "answer": "Machine Learning trains systems using data.",
+      "category": "Education",
+      "keywords": ["machine", "learning"],
+      "created_at": "2026-01-25T20:52:00"
+    },
+    {
+      "id": 28,
+      "question": "What is Deep Learning?",
+      "answer": "Deep Learning uses neural networks.",
+      "category": "Education",
+      "keywords": ["deep", "neural"],
+      "created_at": "2026-01-25T20:52:00"
+    },
+    {
+      "id": 29,
+      "question": "What is Python?",
+      "answer": "Python is a popular programming language.",
+      "category": "Programming",
+      "keywords": ["python", "programming"],
+      "created_at": "2026-01-25T20:52:00"
+    },
+    {
+      "id": 30,
+      "question": "What is JavaScript?",
+      "answer": "JavaScript is used for web development.",
+      "category": "Programming",
+      "keywords": ["javascript", "web"],
+      "created_at": "2026-01-25T20:52:00"
+    },
+    {
+      "id": 31,
+      "question": "What is Cloud Computing?",
+      "answer": "Cloud means remote servers for data and computing.",
+      "category": "Technology",
+      "keywords": ["cloud", "computing"],
+      "created_at": "2026-01-25T20:52:00"
+    },
+    {
+      "id": 32,
+      "question": "Do you offer internships?",
+      "answer": "Internship openings are posted on our careers page.",
+      "category": "General",
+      "keywords": ["internship", "career"],
+      "created_at": "2026-01-25T20:52:00"
+    },
+    {
+      "id": 33,
+      "question": "Can I update my shipping address?",
+      "answer": "Yes, before order shipment.",
+      "category": "Orders",
+      "keywords": ["shipping", "address"],
+      "created_at": "2026-01-25T20:52:00"
+    },
+    {
+      "id": 34,
+      "question": "Can I change payment method?",
+      "answer": "Payment method cannot be changed after placing order.",
+      "category": "Billing",
+      "keywords": ["payment", "change"],
+      "created_at": "2026-01-25T20:52:00"
+    },
+    {
+      "id": 35,
+      "question": "Do you offer EMI?",
+      "answer": "EMI is available on selected cards.",
+      "category": "Billing",
+      "keywords": ["emi", "installment"],
+      "created_at": "2026-01-25T20:52:00"
+    },
+    {
+      "id": 36,
+      "question": "Where are you located?",
+      "answer": "We are located globally with online support.",
+      "category": "General",
+      "keywords": ["location", "address"],
+      "created_at": "2026-01-25T20:52:00"
+    },
+    {
+      "id": 37,
+      "question": "How long does refund take?",
+      "answer": "Refund takes up to 7 business days.",
+      "category": "Billing",
+      "keywords": ["refund", "days"],
+      "created_at": "2026-01-25T20:52:00"
+    },
+    {
+      "id": 38,
+      "question": "What currencies do you support?",
+      "answer": "We support USD, EUR, GBP, PKR, and more.",
+      "category": "Billing",
+      "keywords": ["currency", "payment"],
+      "created_at": "2026-01-25T20:52:00"
+    },
+    {
+      "id": 39,
+      "question": "What countries do you ship to?",
+      "answer": "We ship to more than 120 countries.",
+      "category": "Shipping",
+      "keywords": ["ship", "countries"],
+      "created_at": "2026-01-25T20:52:00"
+    },
+    {
+      "id": 40,
+      "question": "How do I update my phone number?",
+      "answer": "Account Settings → Phone → Update",
+      "category": "Account Management",
+      "keywords": ["phone", "update"],
+      "created_at": "2026-01-25T20:52:00"
+    }
+  ]
+}
